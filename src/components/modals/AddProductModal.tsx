@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Modal, Form, Input, Select, InputNumber, Row, Col, Typography, Button } from 'antd';
-import { InboxOutlined, DeleteOutlined, CheckCircleFilled } from '@ant-design/icons';
+import { Modal, Form, Input, Select, InputNumber, Row, Col, Typography } from 'antd';
+import { InboxOutlined, CheckCircleFilled } from '@ant-design/icons';
 import { useAppDispatch } from '../../features/hooks';
 import { addProduct } from '../../features/productsSlice';
 
